@@ -1,0 +1,6 @@
+crewai
+streamlit
+pypdf
+python-dotenv
+pandas
+google-genai
